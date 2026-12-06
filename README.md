@@ -7,7 +7,7 @@ High-performance and scalable log collector with on-the-fly parsing that stores 
 ## Configure
 
 1. Put your database settings to `config/config.exs`
-2. Put your secrets to `envs/.env` (see `envs/example.env`)
+2. Put your secrets to `envs/.env` (see `envs/example.env`) and `envs/env.conf` (see `envs/example_env.conf`)
 3. See `nginx.conf` for update your nginx config and `clickhouse_schema.sql` for Clickhouse migration. You need synchronize schema for `nginx.conf` and `clickhouse_schema.sql`.
 If you need modify access log schema, use `mix generate_configs` (`lib/mix/tasks/generate_configs.ex`).
 

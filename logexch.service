@@ -7,6 +7,7 @@ Type=simple
 User=logexch
 Group=logexch
 WorkingDirectory=/srv/logexch
+EnvironmentFile=/srv/logexch/envs/env.conf
 ExecStart=/srv/logexch/bin/logexch_release start
 ExecStop=/srv/logexch/bin/logexch_release stop
 Restart=on-failure
