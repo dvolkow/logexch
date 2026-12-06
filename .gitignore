@@ -26,3 +26,5 @@ logexch-*.tar
 *.env
 envs/*.env
 *.tar.gz
+logexch.service
+mix.lock
